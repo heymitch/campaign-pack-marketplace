@@ -1,0 +1,27 @@
+{
+  "name": "campaign-pack",
+  "version": "1.0.0",
+  "description": "The CCMB Quick-Start Campaign Pack — 14 skills for marketers who need to ship campaigns fast. Four utilities (ai-hunter-v2, sentence-editor, headline-writer, morning-kickstart) for daily writing quality, four sequence-builders (welcome, abandoned-cart, fomo, post-purchase) for full campaign arcs, and six atomic email skills (educational, objection-crush, social-proof, last-call, downsell, win-back) for one-off sends. Chains cleanly with the email-nurture skill in claude-code-marketing-bootcamp.",
+  "author": {
+    "name": "Mitch Harris",
+    "email": "mitch@ship30for30.com"
+  },
+  "homepage": "https://claudecodemarketingbootcamp.com/",
+  "license": "Personal/purchaser use only. Not for redistribution.",
+  "keywords": [
+    "ccmb",
+    "campaign-pack",
+    "email-marketing",
+    "welcome-sequence",
+    "abandoned-cart",
+    "fomo",
+    "downsell",
+    "win-back",
+    "social-proof",
+    "ai-hunter",
+    "headline-writer",
+    "sentence-editor",
+    "morning-kickstart",
+    "ltl"
+  ]
+}

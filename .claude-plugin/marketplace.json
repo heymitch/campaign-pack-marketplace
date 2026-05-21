@@ -1,0 +1,20 @@
+{
+  "name": "campaign-pack-marketplace",
+  "owner": {
+    "name": "Mitch Harris",
+    "email": "mitch@ship30for30.com"
+  },
+  "metadata": {
+    "description": "The Claude Code Marketing Bootcamp Quick-Start Campaign Pack — gated bonus marketplace for the 48-hour expiring-bonus cohort. Single plugin with 14 skills covering daily writing utilities, full email sequence builders, and atomic campaign emails.",
+    "version": "1.0.0",
+    "homepage": "https://claudecodemarketingbootcamp.com/"
+  },
+  "plugins": [
+    {
+      "name": "campaign-pack",
+      "source": "./plugins/campaign-pack",
+      "description": "14 skills for marketers who need to ship campaigns fast — 4 daily writing utilities, 4 sequence builders, 6 atomic email skills. Chains with the email-nurture skill in the main CCMB plugin.",
+      "version": "1.0.0"
+    }
+  ]
+}
